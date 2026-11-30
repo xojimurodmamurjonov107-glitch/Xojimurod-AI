@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b18">
+  <title>MyAI — Shaxsiy AI yordamchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="logo" href="#" aria-label="MyAI bosh sahifa">
+        <span class="logo-icon">✦</span> MyAI
+      </a>
+      <div class="status-pill">
+        <span class="dot"></span>
+        <span>AI yordamchi</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="avatar-section">
+        <div class="orb">
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+          <div class="orb-core"></div>
+
+          <div class="robot" id="robot">
+            <div class="antenna"><span></span></div>
+            <div class="head">
+              <div class="forehead"><span>✦</span></div>
+              <div class="eyes">
+                <div class="eye"><div class="pupil"></div></div>
+                <div class="eye"><div class="pupil"></div></div>
+              </div>
+              <div class="cheeks"><i></i><i></i></div>
+              <div class="mouth" id="mouth"></div>
+              <div class="jaw"></div>
+            </div>
+            <div class="neck"></div>
+            <div class="body-robot">
+              <div class="chest-light"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-label"><span></span> YOUR PERSONAL AI</div>
+        <h1>Men <span>MyAI</span></h1>
+        <p id="status">Salom! Men bilan suhbatlash 😊</p>
+
+        <div class="feature-chips">
+          <span>✦ Aqlli yordamchi</span>
+          <span>◉ Ovozli suhbat</span>
+        </div>
+      </section>
+
+      <section class="chat">
+        <div class="chat-header">
+          <div class="chat-avatar">✦</div>
+          <div class="chat-heading">
+            <h2>MyAI Assistant</h2>
+            <p><span class="dot"></span> Suhbatga tayyor</p>
+          </div>
+          <button id="clearBtn" class="clear-btn" type="button"
+            title="Suhbatni tozalash" aria-label="Suhbatni tozalash">↻</button>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite">
+          <div class="welcome-card">
+            <div class="welcome-icon">✦</div>
+            <h3>Salom! Men MyAI 👋</h3>
+            <p>Savolingni yoz. Birgalikda yangi narsalarni o‘rganamiz!</p>
+            <div class="suggestions">
+              <button type="button" class="suggestion">Sen nimalar qila olasan?</button>
+              <button type="button" class="suggestion">JavaScript nima?</button>
+              <button type="button" class="suggestion">Misol hisobla: 25 * 4</button>
+            </div>
+          </div>
+        </div>
+
+        <form id="chatForm" class="composer">
+          <button type="button" id="micBtn" class="icon-btn"
+            title="Ovoz bilan gapirish" aria-label="Mikrofon">🎙️</button>
+          <input id="userInput" type="text"
+            placeholder="MyAI ga xabar yoz..."
+            autocomplete="off" maxlength="2000"
+            aria-label="Xabaringiz">
+          <button type="submit" id="sendBtn" class="send-btn"
+            aria-label="Xabar yuborish">➤</button>
+        </form>
+
+        <div class="bottom-note">
+          <span>✦</span> MyAI · Har kuni yangi bilim
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
